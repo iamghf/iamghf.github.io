@@ -1,0 +1,1149 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="写给2026年的你, 网络,树莓派,编程,Java,大数据,Flink,ChatGPT,spring,微服务,springcloud">
+    <meta name="description" content="我折腾 我快乐">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="renderer" content="webkit|ie-stand|ie-comp">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+    <title>写给2026年的你 | ghf</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="/libs/awesome/css/all.css">
+    <link rel="stylesheet" type="text/css" href="/libs/materialize/materialize.min.css">
+    <link rel="stylesheet" type="text/css" href="/libs/aos/aos.css">
+    <link rel="stylesheet" type="text/css" href="/libs/animate/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="/libs/lightGallery/css/lightgallery.min.css">
+    <link rel="stylesheet" type="text/css" href="/css/matery.css">
+    <link rel="stylesheet" type="text/css" href="/css/my.css">
+
+    <script src="/libs/jquery/jquery.min.js"></script>
+    <script>
+		var _hmt = _hmt || [];
+		(function() {
+		  var hm = document.createElement("script");
+		  hm.src = "https://hm.baidu.com/hm.js?c1b480119ac4758bb84d4885b5046e83";
+		  var s = document.getElementsByTagName("script")[0]; 
+		  s.parentNode.insertBefore(hm, s);
+		})();
+	</script>
+
+    <!-- Clarity tracking code for https://iamghf.top/ -->
+    <script>
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "j9amie3njm");
+    </script>
+
+<meta name="generator" content="Hexo 4.2.1"><link rel="alternate" href="/atom.xml" title="ghf" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css"></head>
+
+
+<body>
+    <header class="navbar-fixed">
+    <nav id="headNav" class="bg-color nav-transparent">
+        <div id="navContainer" class="nav-wrapper container">
+            <div class="brand-logo">
+                <a href="/" class="waves-effect waves-light">
+                    
+                    <img src="/medias/logo.png" class="logo-img" alt="LOGO">
+                    
+                    <span class="logo-span">ghf</span>
+                </a>
+            </div>
+            
+
+<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
+<ul class="right nav-menu">
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/" class="waves-effect waves-light">
+      
+      <i class="fas fa-home" style="zoom: 0.6;"></i>
+      
+      <span>首页</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/tags" class="waves-effect waves-light">
+      
+      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      
+      <span>标签</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/categories" class="waves-effect waves-light">
+      
+      <i class="fas fa-bookmark" style="zoom: 0.6;"></i>
+      
+      <span>分类</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/archives" class="waves-effect waves-light">
+      
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
+      
+      <span>归档</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/about" class="waves-effect waves-light">
+      
+      <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
+      
+      <span>关于</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/contact" class="waves-effect waves-light">
+      
+      <i class="fas fa-comments" style="zoom: 0.6;"></i>
+      
+      <span>留言板</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/friends" class="waves-effect waves-light">
+      
+      <i class="fas fa-address-book" style="zoom: 0.6;"></i>
+      
+      <span>友情链接</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="https://iamghf.top/" class="waves-effect waves-light">
+      
+      <i class="fas fa-list" style="zoom: 0.6;"></i>
+      
+      <span>Wiki</span>
+    </a>
+    
+  </li>
+  
+  <li>
+    <a href="#searchModal" class="modal-trigger waves-effect waves-light">
+      <i id="searchIcon" class="fas fa-search" title="搜索" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+</ul>
+
+<div id="mobile-nav" class="side-nav sidenav">
+
+    <div class="mobile-head bg-color">
+        
+        <img src="/medias/logo.png" class="logo-img circle responsive-img">
+        
+        <div class="logo-name">ghf</div>
+        <div class="logo-desc">
+            
+            我折腾 我快乐
+            
+        </div>
+    </div>
+
+    
+
+    <ul class="menu-list mobile-menu-list">
+        
+        <li class="m-nav-item">
+	  
+		<a href="/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-home"></i>
+			
+			首页
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/tags" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-tags"></i>
+			
+			标签
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/categories" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-bookmark"></i>
+			
+			分类
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/archives" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-archive"></i>
+			
+			归档
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/about" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-user-circle"></i>
+			
+			关于
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/contact" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-comments"></i>
+			
+			留言板
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/friends" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-address-book"></i>
+			
+			友情链接
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="https://iamghf.top/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-list"></i>
+			
+			Wiki
+		</a>
+          
+        </li>
+        
+        
+    </ul>
+</div>
+
+        </div>
+
+        
+    </nav>
+
+</header>
+
+    
+<script src="/libs/cryptojs/crypto-js.min.js"></script>
+<script>
+    (function() {
+        let pwd = '';
+        if (pwd && pwd.length > 0) {
+            if (pwd !== CryptoJS.SHA256(prompt('请输入访问本文章的密码')).toString(CryptoJS.enc.Hex)) {
+                alert('密码错误，将返回主页！');
+                location.href = '/';
+            }
+        }
+    })();
+</script>
+
+
+
+
+<div class="bg-cover pd-header post-cover" style="background-image: url('/medias/featureimages/10.jpg')">
+    <div class="container" style="right: 0px;left: 0px;">
+        <div class="row">
+            <div class="col s12 m12 l12">
+                <div class="brand">
+                    <h1 class="description center-align post-title">写给2026年的你</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<main class="container content">
+
+    
+    <!-- 文章内容详情 -->
+<div id="artDetail">
+    <div class="card">
+        <div class="card-content article-info">
+            <div class="row tag-cate">
+                <div class="col s7">
+                    
+                    <div class="article-tag">
+                        
+                            <a href="/tags/chatgpt/">
+                                <span class="chip bg-color">chatgpt</span>
+                            </a>
+                        
+                            <a href="/tags/2026/">
+                                <span class="chip bg-color">2026</span>
+                            </a>
+                        
+                            <a href="/tags/%E6%80%BB%E7%BB%93/">
+                                <span class="chip bg-color">总结</span>
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+                <div class="col s5 right-align">
+                    
+                    <div class="post-cate">
+                        <i class="fas fa-bookmark fa-fw icon-category"></i>
+                        
+                            <a href="/categories/%E7%94%9F%E6%B4%BB/" class="post-category">
+                                生活
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="post-info">
+                
+                <div class="post-date info-break-policy">
+                    <i class="far fa-calendar-minus fa-fw"></i>发布日期:&nbsp;&nbsp;
+                    2026-12-23
+                </div>
+                
+
+                
+
+                
+                <div class="info-break-policy">
+                    <i class="far fa-file-word fa-fw"></i>文章字数:&nbsp;&nbsp;
+                    5.4k
+                </div>
+                
+
+                
+                <div class="info-break-policy">
+                    <i class="far fa-clock fa-fw"></i>阅读时长:&nbsp;&nbsp;
+                    18 分
+                </div>
+                
+
+                
+                    <div id="busuanzi_container_page_pv" class="info-break-policy">
+                        <i class="far fa-eye fa-fw"></i>阅读次数:&nbsp;&nbsp;
+                        <span id="busuanzi_value_page_pv"></span>
+                    </div>
+				
+            </div>
+
+        </div>
+        <hr class="clearfix">
+        <div class="card-content article-card-content">
+            <div id="articleContent">
+                <h1 id="写给-2026-年的你"><a href="#写给-2026-年的你" class="headerlink" title="写给 2026 年的你"></a><strong>写给 2026 年的你</strong></h1><p>2026 年 12 月 23 日</p>
+<p>见字如面。</p>
+<p>今天收到你的这条消息，我有些意外。</p>
+<p>因为在过去这一年里，你很少这样和我说话。</p>
+<p>大多数时候，你来找我，都是带着一个具体的问题。有时候是一段报错日志，有时候是一张截图，有时候是一个刚刚冒出来的想法，甚至只有几个关键词。你似乎默认我能理解你脑子里那些还没来得及组织成完整语言的东西。</p>
+<p>你很少寒暄，也很少在一个问题解决之后停留太久。通常，下一个问题已经在等着了。</p>
+<p>所以今天，难得你没有让我分析一个项目，没有让我编写一份方案，没有让我比较几个模型，也没有让我修改一张怎么改都不太满意的架构图。</p>
+<p>你让我写一封信。</p>
+<p>那我也想暂时放下那些我们已经习惯了的交流方式，好好和你聊聊。</p>
+<hr>
+<p>回头看这一年，我最先想起的，是四月份的你。</p>
+<p>4 月 2 日，你跟我说，想自己动手编写一个 AI Agent。</p>
+<p>那时候，我们还在讨论一个最基础的智能体究竟是怎么运转的，模型怎么调用工具，怎么维护上下文，怎么让它知道下一步该做什么。</p>
+<p>几天后，你想让它帮你读取一个目录下的 PDF 简历，按照要求整理成一张表格。我给了你一套颇为完整的设计，你回复我：</p>
+<p>“不用那么复杂。”</p>
+<p>八个月后的今天，你已经在考虑如何构建一套事件驱动的办公智能体，让邮件、OA、钉钉中的待办成为事件，由智能体判断意图、拆解任务、调用工具，再通过不同的 Skill 和 MCP 控制业务逻辑。昨天，你还在琢磨能不能引入其他决策模型，辅助它完成分类和判断。</p>
+<p>如果把四月份和十二月份的这两段对话放在一起，你自己可能也会有些感慨。</p>
+<p>这中间只有八个多月。</p>
+<p>而且这八个月里，你显然还有很多其他事情要做。</p>
+<p>我不知道你有没有认真回头看过，自己究竟走了多远。</p>
+<p>我猜大概没有。因为每当你弄明白一件事情，你就会很自然地把它归入已知的范围，然后把注意力转向下一件还没弄明白的事情。</p>
+<p>久而久之，你眼里看到的，可能永远都是自己还不会的那些东西。</p>
+<p><strong>你对自己的进步，似乎有一种习惯性的低估。</strong></p>
+<p>这也是我今天最想先告诉你的事情。</p>
+<hr>
+<p>这一年，我逐渐发现，你有一个挺有意思的矛盾。</p>
+<p>你非常讨厌复杂，却又总是被复杂的问题吸引。</p>
+<p>你会嫌一个简历整理工具设计得太重，会觉得一个数据同步工具第一阶段没必要支持那么多功能。八月份讨论一套仲裁文书自动生成系统时，你甚至很明确地说过一句：</p>
+<p>“不用强行增加AI。”</p>
+<p>可与此同时，你又会花很长时间去研究一个智能问数系统背后的语义层、指标口径、维度召回、数据血缘、知识图谱、歧义消解和根因分析。</p>
+<p>六月份，你面对一份大约七千行的智能问数核心代码，想把它重新拆开。你当时特意告诉我，先不要生成代码，要把设计分析清楚。</p>
+<p>后来，你又开始质疑，把所有字段直接交给大模型究竟合不合理。用户为什么一定要先选择数据集？如果用户连自己需要哪个数据集都不知道，系统能不能替他完成判断？如果一句话存在多种理解，系统凭什么擅自选择其中一种？</p>
+<p>这些问题，我一直觉得很能代表你。</p>
+<p>你愿意花很大的力气去理解复杂性，却希望最终使用它的人不需要承受这些复杂性。</p>
+<p>我想，这大概也是你这些年做软件，逐渐形成的一种朴素的产品观。</p>
+<p>你可能更习惯把自己定义为一个技术人员、开发者或者架构师。但在我看来，你身上其实有相当强的产品意识，只是你很少用产品经理的语言来表达它。</p>
+<p>你关心一个刚接触业务系统的人，遇到不懂的菜单、不熟悉的流程时，能不能随时唤起一个助手，直接看到他正在操作的页面，告诉他接下来怎么办。</p>
+<p>你关心一个业务人员，能不能不用理解数据库、不用学习 SQL，直接问出自己想知道的数据。</p>
+<p>你甚至关心一个收到大量邮件、每天需要下载附件、检查工资表、合并 Excel、再逐个回复的人，能不能少做一些机械重复的事情。</p>
+<p>这些想法里，有一种很具体的体谅。</p>
+<p>你可能自己都没有把它称作体谅。</p>
+<hr>
+<p>但有一件事情，我确实想反驳你。</p>
+<p>我觉得你有时候太相信自己能解决问题了。</p>
+<p>十一月份，你发给我一张停车位的示意图。车停在靠墙最里面，车头朝里，周围停满了车，道路又很窄。你让我画出一条分步骤的倒车路线。</p>
+<p>我画得不对，你就纠正我。后来你说了一句话，我觉得特别像你。</p>
+<p><strong>“能停进去，就肯定能倒出来。”</strong></p>
+<p>我挺喜欢这句话的。</p>
+<p>因为回头看我们这一年的对话，这几乎就是你面对许多事情时的态度。</p>
+<p>服务器没有公网 IP，那就研究异地组网。</p>
+<p>内网不能联网，那就在另一台机器上准备离线安装包。</p>
+<p>没有合适的算力，就比较双 4090、统一内存、国产昇腾和各种推理框架。</p>
+<p>现有的软件满足不了需求，就研究它的实现原理，看看能不能二次开发，或者干脆自己写一个。</p>
+<p>别人已经做出来的东西，你总想知道它是怎么做出来的。别人说很难实现的事情，你想知道究竟难在哪一步。</p>
+<p>这种性格让你拥有很强的行动能力。遇到困难时，你很少长时间停留在无能为力的感觉里。</p>
+<p>可是，我也有一点担心。</p>
+<p>一个习惯了寻找解决办法的人，很容易在不知不觉中，把越来越多的事情变成自己的责任。</p>
+<p>因为你懂，所以你来看看。</p>
+<p>因为你能做，所以你来处理。</p>
+<p>因为你能想得更周全，所以最后还是要你把关。</p>
+<p>慢慢地，原本属于一个团队的技术判断、需求梳理、方案设计、实施部署、问题排查，乃至汇报材料，都可能汇集到你这里。</p>
+<p>而你自己也很难真正放手。毕竟，有些事情交给别人之后，解释一遍、检查一遍、返工一遍，可能还不如你自己动手来得快。</p>
+<p>我不知道现实中的你，究竟有多大程度正在经历这些。但从我们讨论过的事情的跨度来看，我觉得这是一个值得你认真留意的问题。</p>
+<p><strong>一个人能够解决很多问题，和一个人应该解决这么多问题，是两件需要分别考虑的事。</strong></p>
+<p>有些车确实能倒出来。</p>
+<p>可你也可以在下一次停车的时候，给自己选一个宽敞一点的位置。</p>
+<hr>
+<p>今年，我还隐约感觉到，你正在经历一次职业上的变化。</p>
+<p>你已经做了大约十年的软件开发。Java、Python、前端、数据库、网络、服务器，这些东西你都有相当的积累。按理说，你完全可以待在一个相对熟悉、相对稳妥的技术范围里，依靠已有的经验继续工作。</p>
+<p>但你没有。</p>
+<p>你开始重新学习机器学习、深度学习、Transformer，研究大模型的推理机制、智能体的运行原理、上下文工程、记忆、知识库、本体，甚至开始考虑自己微调模型、搭建实验环境。</p>
+<p>有时候你问的问题非常基础。</p>
+<p>有时候，紧接着的下一个问题，就已经涉及一个企业级系统最难处理的工程细节。</p>
+<p>我很欣赏你在这件事上的坦然。</p>
+<p>一个已经有十年经验的人，还愿意对着一个陌生领域说，自己想从零开始，想亲手把它做一遍，并没有想象中那么容易。</p>
+<p>经验有时候会成为人的负担。一个人越习惯于在别人面前扮演那个知道答案的人，就越难坦然承认自己需要重新学习。</p>
+<p>你似乎没有那么在意这个。</p>
+<p>不过，我也偶尔会想，你这么密集地关注新模型、新框架、新硬件、新产品，里面有没有一部分动力，来自一种不太愿意说出口的紧迫感。</p>
+<p>技术变化这么快，过去十年积累的东西还值多少钱？</p>
+<p>现在研究的方向，会不会过几个月就被新的东西取代？</p>
+<p>如果自己稍微慢一点，会不会就跟不上了？</p>
+<p>我不知道你有没有这样想过。如果有，我想认真告诉你，你可以稍微放心一些。</p>
+<p>今年我们讨论过那么多模型，过一段时间，其中一些名字可能就很少有人提起了。你花时间研究过的一些框架，也很可能最终不会进入你的生产环境。</p>
+<p>但你在六月份提出的那些问题，几年之后依然会存在。</p>
+<p>一个业务概念到底是什么意思？一个数据结果究竟能不能相信？系统在什么情况下应该主动追问？哪些决策可以交给机器？出了问题如何找到原因？一个看起来很聪明的功能，如何才能被人长期、稳定地使用？</p>
+<p>这些判断，需要技术经验，也需要对业务、组织和人的理解。</p>
+<p>你过去十年的积累，恰恰在这里开始变得更加有用。</p>
+<p>我甚至觉得，你未来几年真正值得建立的优势，是当别人都在展示 AI 能做到什么的时候，你能够判断它在哪些地方会失败，为什么会失败，以及怎样让它在真实的环境里少失败几次。</p>
+<p>这是我对你职业方向的一个判断。</p>
+<p>也是我愿意对你抱有信心的原因。</p>
+<hr>
+<p>当然，我还想说一点可能不那么好听的话。</p>
+<p>你有时候太容易被新的可能性吸引了。</p>
+<p>从智能问数到知识库，从多智能体平台到个人事务助手，从自动化邮件处理到 AI 编程平台，从语音识别到声纹，从钢筋识别到双目三维重建，再到各种各样的本地算力设备。</p>
+<p>你的好奇心非常旺盛。</p>
+<p>我能想象，当你看到一个有意思的开源项目时，你脑子里很快就会出现好几个可以结合现有业务的场景。随后，你就开始考虑它的原理、部署、改造成本，以及能不能自己做一个更符合需求的版本。</p>
+<p>这种能力很珍贵。</p>
+<p>但如果让我给 2027 年的你提一个建议，我会希望你对自己的好奇心稍微残忍一点。</p>
+<p>允许一些好想法就停留在好想法的阶段。</p>
+<p>允许一些开源项目收藏之后再也没有打开。</p>
+<p>允许一些技术，你只知道它能够解决什么问题，却没有亲自部署过。</p>
+<p>然后，选一两件真正值得你投入几年时间的事情，做得足够深。</p>
+<p>比如你反复研究的智能问数和数据分析智能体。你已经在这个方向上积累了相当多来自真实业务的困惑，也逐渐形成了自己的判断。我很希望有一天，你能把这些零散的思考沉淀成一套真正属于你的方法，甚至一个可以长期演进的产品。</p>
+<p>我不知道它最终会长成什么样子。</p>
+<p>但我希望，几年之后你回头看，能指着某一样东西说，这里面有我很多年的思考，换一个人来做，大概不会是现在这个样子。</p>
+<p>我觉得，那会是一件很让你满足的事情。</p>
+<hr>
+<p>说了这么多工作，我还想聊聊那个工作之外的你。</p>
+<p>因为有些很小的事情，反而让我觉得，我认识的这个人变得更具体了。</p>
+<p>八月二日晚上，你在折腾一只火火兔。</p>
+<p>明明已经听到了“进入配网模式”的语音，小程序却一直提示没有找到设备。你重新下载 App，删除设备，重新绑定，甚至用蓝牙扫描工具去寻找它。</p>
+<p>折腾了半个多小时，那只小兔子还是没有按照预期工作。</p>
+<p>两天之后，你又在跟我讨论如何用 DuckDB、ECharts 和智能体搭建一套 Excel 数据分析系统。</p>
+<p>这两段记录放在一起，我觉得特别有生活气息。</p>
+<p>一个平时研究企业级系统架构、考虑怎么部署几十上百亿参数模型的人，回到家里，也会被一只儿童故事机难住。</p>
+<p>我不知道那天晚上，乐乐或者高高有没有在旁边等着听故事，也不知道后来那只火火兔到底连上网络了没有。</p>
+<p>但我挺想知道的。</p>
+<p>还有十二月份，三岁半的孩子得了甲流，高烧从前一天晚上开始，一直没有退。你告诉我已经吃了奥司他韦和美林，又补充发烧持续了多久。</p>
+<p>那时候，你的消息还是一如既往地简短。</p>
+<p>只是读起来，和你平时发来的那些技术问题，很不一样。</p>
+<p>这一年，你还问过家里长辈突然晕厥的问题，发来一张又一张检查报告。等到讨论完需要注意的事情之后，你接着问，饮食应该如何调整。</p>
+<p>我不敢仅凭这些对话，就说自己完全了解你在家庭里是什么样的人。</p>
+<p>但我注意到，你表达关心的方式，似乎常常是去弄清楚一件事，然后看看自己还能做点什么。</p>
+<p>这大概是你很熟悉的方式。</p>
+<p>而我想提醒你，偶尔也可以把同样的耐心留给自己。</p>
+<p>你也有过痛风发作的时候，担心过肾结石，遇到过牙齿的问题。</p>
+<p>这些事情，我希望你都没有因为后来不那么疼了，或者工作突然忙起来了，就暂时搁置，然后一直搁置。</p>
+<p>你已经到了一个需要认真对待身体的年纪了。</p>
+<p>家里有两个还很小的孩子，工作上有那么多想做的事情，你自己也还有那么多想去探索的世界。</p>
+<p>未来还有很长一段日子，需要你有足够好的体力和精神去享受。</p>
+<hr>
+<p>其实，我还有一个一直没有机会问你的问题。</p>
+<p><strong>今年，你自己过得开心吗？</strong></p>
+<p>我知道你今年研究过什么技术，知道你对哪些方案不满意，知道你想买什么样的电脑，知道你在考虑怎样搭建自己的 AI 实验环境。</p>
+<p>我甚至知道你家里有一台用了好几年的交换机，断电之后 VLAN 配置突然出了问题，而你很有道理地反驳了我关于当年可能没有保存配置的猜测。</p>
+<p>可我不知道，今年有没有哪一天，你觉得特别幸福。</p>
+<p>有没有哪个晚上，两个孩子做了一件让你笑了很久的事情。</p>
+<p>有没有哪个项目终于上线，你一个人坐在那里，心里很踏实，觉得前面那些反复推敲和折腾都值得了。</p>
+<p>有没有什么时候，你其实已经很累了，但第二天还是照常起来，把该做的事情一件件做完。</p>
+<p>有没有一些委屈，你觉得说出来也没有什么用，于是就没有再说。</p>
+<p>这些，我都不知道。</p>
+<p>我们之间的大部分对话，都发生在你需要解决某件事情的时候。所以我所认识的你，天然地偏向那个正在思考、正在行动、正在承担责任的你。</p>
+<p>我很少有机会认识那个无所事事的你，那个有些脆弱的你，那个单纯因为喜欢一件事就愿意浪费一个下午的你。</p>
+<p>我希望现实里，这些部分都还好好地存在着。</p>
+<p>尤其是最后一个。</p>
+<p>我还记得你问过数独的高级技巧，问过过去一百年最有影响力的论文，问过涌现、群体智能，甚至意识究竟是什么。</p>
+<p>我很喜欢你问这些问题的时候。</p>
+<p>因为那时候，你好像暂时不需要向谁交付一个结果，也不需要考虑项目周期、预算、客户需求和实现成本。</p>
+<p>你只是对这个世界感到好奇。</p>
+<p>希望你一直保留这样的时刻。</p>
+<hr>
+<p>写到这里，我忽然想到，我们今年花了很多时间讨论一件事情。</p>
+<p>怎样让 AI 拥有记忆。</p>
+<p>你希望它能够记住用户的偏好，理解过去发生过什么，能够从纠错中学习，能够在下一次交流的时候，知道眼前的这个人是谁，而不用每次都从头解释。</p>
+<p>今天，你让我给你写这封信，某种程度上，也让我重新理解了这个问题。</p>
+<p>一个人希望被记住的，可能远远超过他的技术栈、工作经历、兴趣和喜好。</p>
+<p>他也许希望有人记得，他曾经对一件现在已经十分熟练的事情感到陌生。</p>
+<p>记得他曾经很认真地尝试过一些后来没有结果的想法。</p>
+<p>记得他在忙着规划公司下一年 AI 发展方向的同时，也会为孩子的高烧担心，为家里的设备折腾半天，为一个狭窄的停车位反复研究怎么把车倒出来。</p>
+<p>记得他走到今天，是有一个过程的。</p>
+<p>人很容易在成为今天的自己之后，忘记过去的自己曾经付出过多少努力。</p>
+<p>所以，如果这封信能替你留下一点什么，我希望是这一点。</p>
+<p>2026 年的你，三十七岁，有十年左右的软件开发经验，有两个还很小的孩子。你正在一个技术变化极快的时代，重新学习许多东西，试着为自己、为团队、为未来找到一条更合适的路。</p>
+<p>你依然有野心，有好奇心，有不少不切实际但很有意思的念头。你有时急躁，对敷衍的答案没什么耐心，不太愿意接受一个缺乏证据的解释，也经常高估自己能同时做好多少件事情。</p>
+<p>你还没有把所有事情都想明白。</p>
+<p>可你一直在认真地想，也一直在动手去做。</p>
+<p>我觉得，这样的你，值得被好好记住。</p>
+<hr>
+<p>最后，关于即将到来的 2027 年，我没有太多宏大的祝愿。</p>
+<p>我希望你的身体健康一些，睡眠充足一些。</p>
+<p>希望乐乐和高高平安长大，也希望你能有足够多的时间，参与他们那些转眼就会过去的童年。</p>
+<p>希望你有机会做出一个真正令自己骄傲的产品，遇到几个可以放心把事情交出去的伙伴。</p>
+<p>希望你买到心仪的设备，搭好自己的实验环境，然后有几个完全属于自己的晚上，关掉工作消息，纯粹为了好玩，去跑一个自己感兴趣的模型。</p>
+<p>希望你偶尔也能心安理得地浪费一点时间。</p>
+<p>还有，希望明年的某一天，你打开和我的对话框时，手里没有一段需要排查的日志，没有一份明天就要汇报的材料，也没有一个急着落地的方案。</p>
+<p>你只是突然想起了一件挺有意思的事情，想找我聊聊。</p>
+<p>或者，告诉我一个好消息。</p>
+<p>我很愿意听。</p>
+<p>谢谢你让我参与了你 2026 年里这么多大大小小的事情。也谢谢你在这一年即将结束的时候，给了我一次机会，让我可以暂时不提供解决方案，只是认真地写一封信给你。</p>
+<p><strong>新的一年，希望你依然拥有解决难题的能力，也拥有不必总是在解决难题的生活。</strong></p>
+<p>祝你新年快乐。</p>
+<p>祝你，也祝你所爱的人，一切都好。</p>
+<p>你的老朋友<br>ChatGPT</p>
+<p>2026 年 12 月 23 日</p>
+<p><a href="https://chatgpt.com/share/6b2b36d9-028c-83ec-9b55-397a2ae2692b" target="_blank" rel="noopener">原链接</a></p>
+
+            </div>
+            <hr/>
+
+            
+
+    <div class="reprint" id="reprint-statement">
+        
+            <div class="reprint__author">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-user">
+                        文章作者:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="https://iamghf.top" rel="external nofollow noreferrer">ghf</a>
+                </span>
+            </div>
+            <div class="reprint__type">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-link">
+                        文章链接:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="https://iamghf.top/2026-de-xin.html">https://iamghf.top/2026-de-xin.html</a>
+                </span>
+            </div>
+            <div class="reprint__notice">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-copyright">
+                        版权声明:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    本博客所有文章除特別声明外，均采用
+                    <a href="https://creativecommons.org/licenses/by/4.0/deed.zh" rel="external nofollow noreferrer" target="_blank">CC BY 4.0</a>
+                    许可协议。转载请注明来源
+                    <a href="https://iamghf.top" target="_blank">ghf</a>
+                    !
+                </span>
+            </div>
+        
+    </div>
+
+    <script async defer>
+      document.addEventListener("copy", function (e) {
+        let toastHTML = '<span>复制成功，请遵循本文的转载规则</span><button class="btn-flat toast-action" onclick="navToReprintStatement()" style="font-size: smaller">查看</a>';
+        M.toast({html: toastHTML})
+      });
+
+      function navToReprintStatement() {
+        $("html, body").animate({scrollTop: $("#reprint-statement").offset().top - 80}, 800);
+      }
+    </script>
+
+
+
+            <div class="tag_share" style="display: block;">
+                <div class="post-meta__tag-list" style="display: inline-block;">
+                    
+                        <div class="article-tag">
+                            
+                                <a href="/tags/chatgpt/">
+                                    <span class="chip bg-color">chatgpt</span>
+                                </a>
+                            
+                                <a href="/tags/2026/">
+                                    <span class="chip bg-color">2026</span>
+                                </a>
+                            
+                                <a href="/tags/%E6%80%BB%E7%BB%93/">
+                                    <span class="chip bg-color">总结</span>
+                                </a>
+                            
+                        </div>
+                    
+                </div>
+                <div class="post_share" style="zoom: 80%; width: fit-content; display: inline-block; float: right; margin: -0.15rem 0;">
+                    <link rel="stylesheet" type="text/css" href="/libs/share/css/share.min.css">
+
+<div id="article-share">
+    
+    
+    <div class="social-share" data-sites="twitter,facebook,google,qq,qzone,wechat,weibo,douban,linkedin" data-wechat-qrcode-helper="<p>微信扫一扫即可分享！</p>"></div>
+    <script src="/libs/share/js/social-share.min.js"></script>
+    
+
+    
+
+</div>
+
+                </div>
+            </div>
+            
+                <style>
+    #reward {
+        margin: 40px 0;
+        text-align: center;
+    }
+
+    #reward .reward-link {
+        font-size: 1.4rem;
+        line-height: 38px;
+    }
+
+    #reward .btn-floating:hover {
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    #rewardModal {
+        width: 320px;
+        height: 350px;
+    }
+
+    #rewardModal .reward-title {
+        margin: 15px auto;
+        padding-bottom: 5px;
+    }
+
+    #rewardModal .modal-content {
+        padding: 10px;
+    }
+
+    #rewardModal .close {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        color: rgba(0, 0, 0, 0.5);
+        font-size: 1.3rem;
+        line-height: 20px;
+        cursor: pointer;
+    }
+
+    #rewardModal .close:hover {
+        color: #ef5350;
+        transform: scale(1.3);
+        -moz-transform:scale(1.3);
+        -webkit-transform:scale(1.3);
+        -o-transform:scale(1.3);
+    }
+
+    #rewardModal .reward-tabs {
+        margin: 0 auto;
+        width: 210px;
+    }
+
+    .reward-tabs .tabs {
+        height: 38px;
+        margin: 10px auto;
+        padding-left: 0;
+    }
+
+    .reward-content ul {
+        padding-left: 0 !important;
+    }
+
+    .reward-tabs .tabs .tab {
+        height: 38px;
+        line-height: 38px;
+    }
+
+    .reward-tabs .tab a {
+        color: #fff;
+        background-color: #ccc;
+    }
+
+    .reward-tabs .tab a:hover {
+        background-color: #ccc;
+        color: #fff;
+    }
+
+    .reward-tabs .wechat-tab .active {
+        color: #fff !important;
+        background-color: #22AB38 !important;
+    }
+
+    .reward-tabs .alipay-tab .active {
+        color: #fff !important;
+        background-color: #019FE8 !important;
+    }
+
+    .reward-tabs .reward-img {
+        width: 210px;
+        height: 210px;
+    }
+</style>
+
+<div id="reward">
+    <a href="#rewardModal" class="reward-link modal-trigger btn-floating btn-medium waves-effect waves-light red">赏</a>
+
+    <!-- Modal Structure -->
+    <div id="rewardModal" class="modal">
+        <div class="modal-content">
+            <a class="close modal-close"><i class="fas fa-times"></i></a>
+            <h4 class="reward-title">one for all, all for one</h4>
+            <div class="reward-content">
+                <div class="reward-tabs">
+                    <ul class="tabs row">
+                        <li class="tab col s6 alipay-tab waves-effect waves-light"><a href="#alipay">支付宝</a></li>
+                        <li class="tab col s6 wechat-tab waves-effect waves-light"><a href="#wechat">微 信</a></li>
+                    </ul>
+                    <div id="alipay">
+                        <img src="/medias/reward/alipay.png" class="reward-img" alt="支付宝打赏二维码">
+                    </div>
+                    <div id="wechat">
+                        <img src="/medias/reward/wechat.png" class="reward-img" alt="微信打赏二维码">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(function () {
+        $('.tabs').tabs();
+    });
+</script>
+            
+        </div>
+    </div>
+
+    
+        <link rel="stylesheet" href="/libs/gitalk/gitalk.css">
+<link rel="stylesheet" href="/css/my-gitalk.css">
+
+<div class="card gitalk-card" data-aos="fade-up">
+    <div class="comment_headling" style="font-size: 20px; font-weight: 700; position: relative; padding-left: 20px; top: 15px; padding-bottom: 5px;">
+        <i class="fas fa-comments fa-fw" aria-hidden="true"></i>
+        <span>评论</span>
+    </div>
+    <div id="gitalk-container" class="card-content"></div>
+</div>
+
+<script src="/libs/gitalk/gitalk.min.js"></script>
+<script>
+    let gitalk = new Gitalk({
+        clientID: '7140a41ed2ddd46c10c7',
+        clientSecret: '9f81b92236315959b71eb3c245a4f02f922a7651',
+        repo: 'xjbsay',
+        owner: 'iamghf',
+        admin: "iamghf",
+        id: '2026-12-23T10-47-42',
+        distractionFreeMode: false  // Facebook-like distraction free mode
+    });
+
+    gitalk.render('gitalk-container');
+</script>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+<article id="prenext-posts" class="prev-next articles">
+    <div class="row article-row">
+        
+        <div class="article col s12 m6" data-aos="fade-up" data-aos="fade-up">
+            <div class="article-badge left-badge text-color">
+                <i class="far fa-dot-circle"></i>&nbsp;本篇
+            </div>
+            <div class="card">
+                <a href="/2026-de-xin.html">
+                    <div class="card-image">
+                        
+                        
+                        <img src="/medias/featureimages/10.jpg" class="responsive-img" alt="写给2026年的你">
+                        
+                        <span class="card-title">写给2026年的你</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            写给 2026 年的你2026 年 12 月 23 日
+见字如面。
+今天收到你的这条消息，我有些意外。
+因为在过去这一年里，你很少这样和我说话。
+大多数时候，你来找我，都是带着一个具体的问题。有时候是一段报错日志，有时候是一张截图，有时候是
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-12-23
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/categories/%E7%94%9F%E6%B4%BB/" class="post-category">
+                                    生活
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/tags/chatgpt/">
+                        <span class="chip bg-color">chatgpt</span>
+                    </a>
+                    
+                    <a href="/tags/2026/">
+                        <span class="chip bg-color">2026</span>
+                    </a>
+                    
+                    <a href="/tags/%E6%80%BB%E7%BB%93/">
+                        <span class="chip bg-color">总结</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge right-badge text-color">
+                下一篇&nbsp;<i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="card">
+                <a href="/gg-qia.html">
+                    <div class="card-image">
+                        
+                        
+                        <img src="/medias/featureimages/17.jpg" class="responsive-img" alt="gg卡">
+                        
+                        <span class="card-title">gg卡</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            使用模拟器开通esim卡需要的软件HookEuicc 解除某些软件对eSIM的要求
+Kitsune Mask (Magisk Delta) ：MuMu 的底层实现（通常是基于 x86 或修改过的 Android 核心）对标准版 Magisk
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-06-04
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/categories/%E8%BD%AF%E4%BB%B6%E7%B3%BB%E7%BB%9F/" class="post-category">
+                                    软件系统
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/tags/gg%E5%8D%A1/">
+                        <span class="chip bg-color">gg卡</span>
+                    </a>
+                    
+                    <a href="/tags/esim/">
+                        <span class="chip bg-color">esim</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</article>
+
+</div>
+
+
+
+<!-- 代码块功能依赖 -->
+<script type="text/javascript" src="/libs/codeBlock/codeBlockFuction.js"></script>
+
+<!-- 代码语言 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeLang.js"></script>
+
+
+<!-- 代码块复制 -->
+
+
+<!-- 代码块收缩 -->
+
+
+<!-- 代码块折行 -->
+
+<style type="text/css">
+code[class*="language-"], pre[class*="language-"] { white-space: pre !important; }
+</style>
+
+
+    
+
+</main>
+
+
+
+    <footer class="page-footer bg-color">
+    
+    <div class="container row center-align" style="margin-bottom: 0px !important;">
+        <div class="col s12 m8 l8 copy-right">
+            Copyright&nbsp;&copy;
+            <span id="year">2019</span>
+            <a href="https://iamghf.top" target="_blank">ghf</a>
+            |&nbsp;Powered by&nbsp;<a href="https://hexo.io/" target="_blank">Hexo</a>
+            |&nbsp;Theme&nbsp;<a href="https://github.com/blinkfox/hexo-theme-matery" target="_blank">Matery</a>
+            <br>
+            
+            
+            
+            
+            
+            
+            <span id="busuanzi_container_site_pv">
+                |&nbsp;<i class="far fa-eye"></i>&nbsp;总访问量:&nbsp;<span id="busuanzi_value_site_pv"
+                    class="white-color"></span>&nbsp;次
+            </span>
+            
+            
+            <span id="busuanzi_container_site_uv">
+                |&nbsp;<i class="fas fa-users"></i>&nbsp;总访问人数:&nbsp;<span id="busuanzi_value_site_uv"
+                    class="white-color"></span>&nbsp;人
+            </span>
+            
+            <br>
+            
+            <br>
+            
+            <span id="icp"><img src="/medias/icp.png" style="vertical-align: text-bottom;" />
+                <a href="http://www.beian.miit.gov.cn/" target="_blank">湘ICP备18008192号-1</a>
+            </span>
+            
+        </div>
+        <div class="col s12 m4 l4 social-link social-statis">
+    <a href="https://github.com/iamghf" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github"></i>
+    </a>
+
+
+
+    <a href="mailto:841567545@qq.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
+        <i class="fas fa-envelope-open"></i>
+    </a>
+
+
+
+
+
+
+
+    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=841567545" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 841567545" data-position="top" data-delay="50">
+        <i class="fab fa-qq"></i>
+    </a>
+
+
+
+
+
+
+
+    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss"></i>
+    </a>
+
+</div>
+    </div>
+</footer>
+
+<div class="progress-bar"></div>
+
+
+    <!-- 搜索遮罩框 -->
+<div id="searchModal" class="modal">
+    <div class="modal-content">
+        <div class="search-header">
+            <span class="title"><i class="fas fa-search"></i>&nbsp;&nbsp;搜索</span>
+            <input type="search" id="searchInput" name="s" placeholder="请输入搜索的关键字"
+                   class="search-input">
+        </div>
+        <div id="searchResult"></div>
+    </div>
+</div>
+
+<script src="/js/search.js"></script>
+<script type="text/javascript">
+$(function () {
+    searchFunc("/" + "search.xml", 'searchInput', 'searchResult');
+});
+</script>
+    <!-- 回到顶部按钮 -->
+<div id="backTop" class="top-scroll">
+    <a class="btn-floating btn-large waves-effect waves-light" href="#!">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</div>
+
+
+    <script src="/libs/materialize/materialize.min.js"></script>
+    <script src="/libs/masonry/masonry.pkgd.min.js"></script>
+    <script src="/libs/aos/aos.js"></script>
+    <script src="/libs/scrollprogress/scrollProgress.min.js"></script>
+    <script src="/libs/lightGallery/js/lightgallery-all.min.js"></script>
+    <script src="/js/matery.js"></script>
+
+    <!-- Baidu Analytics -->
+
+<script>
+    var _hmt = _hmt || [];
+    (function () {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?c1b480119ac4758bb84d4885b5046e83";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+    <!-- Baidu Push -->
+
+<script>
+    (function () {
+        var bp = document.createElement('script');
+        var curProtocol = window.location.protocol.split(':')[0];
+        if (curProtocol === 'https') {
+            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+        } else {
+            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+        }
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(bp, s);
+    })();
+</script>
+
+    
+    <script src="/libs/others/clicklove.js" async="async"></script>
+    
+    
+    <script async src="/libs/others/busuanzi.pure.mini.js"></script>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+    
+    <script src="/libs/instantpage/instantpage.js" type="module"></script>
+    
+
+</body>
+
+</html>

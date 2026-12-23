@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://iamghf.top/"/>
-  <updated>2026-06-04T11:16:15.922Z</updated>
+  <updated>2026-12-23T02:52:01.158Z</updated>
   <id>https://iamghf.top/</id>
   
   <author>
@@ -17,11 +17,42 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>写给2026年的你</title>
+    <link href="https://iamghf.top/2026-de-xin.html"/>
+    <id>https://iamghf.top/2026-de-xin.html</id>
+    <published>2026-12-23T02:47:42.000Z</published>
+    <updated>2026-12-23T02:52:01.158Z</updated>
+    
+    <summary type="html">
+    
+      
+      
+        
+        
+          &lt;h1 id=&quot;写给-2026-年的你&quot;&gt;&lt;a href=&quot;#写给-2026-年的你&quot; class=&quot;headerlink&quot; title=&quot;写给 2026 年的你&quot;&gt;&lt;/a&gt;&lt;strong&gt;写给 2026 年的你&lt;/strong&gt;&lt;/h1&gt;&lt;p&gt;2026 年 12 月 23
+        
+      
+    
+    </summary>
+    
+    
+      <category term="生活" scheme="https://iamghf.top/categories/%E7%94%9F%E6%B4%BB/"/>
+    
+    
+      <category term="chatgpt" scheme="https://iamghf.top/tags/chatgpt/"/>
+    
+      <category term="2026" scheme="https://iamghf.top/tags/2026/"/>
+    
+      <category term="总结" scheme="https://iamghf.top/tags/%E6%80%BB%E7%BB%93/"/>
+    
+  </entry>
+  
+  <entry>
     <title>gg卡</title>
     <link href="https://iamghf.top/gg-qia.html"/>
     <id>https://iamghf.top/gg-qia.html</id>
     <published>2026-06-04T08:42:28.000Z</published>
-    <updated>2026-06-04T11:16:15.922Z</updated>
+    <updated>2026-06-04T11:31:23.083Z</updated>
     
     <summary type="html">
     
@@ -618,39 +649,6 @@
       <category term="数据治理" scheme="https://iamghf.top/tags/%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86/"/>
     
       <category term="数据运营" scheme="https://iamghf.top/tags/%E6%95%B0%E6%8D%AE%E8%BF%90%E8%90%A5/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>大模型LLM在Text2SQL上的应用实践</title>
-    <link href="https://iamghf.top/llm.html"/>
-    <id>https://iamghf.top/llm.html</id>
-    <published>2024-04-12T03:05:37.000Z</published>
-    <updated>2024-04-12T03:21:52.678Z</updated>
-    
-    <summary type="html">
-    
-      
-      
-        
-        
-          &lt;h1 id=&quot;大模型LLM在Text2SQL上的应用实践&quot;&gt;&lt;a href=&quot;#大模型LLM在Text2SQL上的应用实践&quot; class=&quot;headerlink&quot;
-        
-      
-    
-    </summary>
-    
-    
-      <category term="AI" scheme="https://iamghf.top/categories/AI/"/>
-    
-    
-      <category term="大模型" scheme="https://iamghf.top/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-      <category term="llm" scheme="https://iamghf.top/tags/llm/"/>
-    
-      <category term="text2sql" scheme="https://iamghf.top/tags/text2sql/"/>
-    
-      <category term="langchain" scheme="https://iamghf.top/tags/langchain/"/>
     
   </entry>
   
